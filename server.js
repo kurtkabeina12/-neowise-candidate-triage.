@@ -1,3 +1,4 @@
+//server.js
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { classify } from "./mock-ai.mjs";
